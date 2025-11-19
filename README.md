@@ -1,1 +1,3 @@
-# mcp_orchestrator_grafana
+# MCP Orchestrator Sync + Grafana
+
+Minimal repo.
